@@ -173,6 +173,25 @@
 
 </td>
   </tr>
+  <tr>
+    <td width="96" align="center" valign="top">
+      <br>
+      <a href="https://github.com/strongthium/word-link"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/dark/link.svg"><img src="icons/light/link.svg" width="56" height="56" alt="Strongthium Word Link icon"></picture></a>
+    </td>
+    <td valign="top">
+
+### [Strongthium Word Link](https://github.com/strongthium/word-link)
+
+**Clue finder for word-association party games, for Windows.** Type in the board's words by colour, your team's, the other team's, the neutral ones and the one that loses the game, and get a one-word clue with its number: the word that links the most of yours while keeping clear of the rest, worked out on your PC from a built-in table of 40,000 words. Choose how bold, mark words as they're guessed, and ask Claude for a second opinion with your own API key.
+
+<a href="https://github.com/strongthium/word-link/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/dark/download.svg"><img src="icons/light/download.svg" width="124" height="36" alt="Download Strongthium Word Link"></picture></a>
+<br>
+<a href="https://github.com/strongthium/word-link/actions/workflows/release.yml"><img src="https://github.com/strongthium/word-link/actions/workflows/release.yml/badge.svg?branch=deploy" alt="Build status"></a>
+<img src="https://img.shields.io/badge/platform-Windows-4F6BF5?style=flat-square" alt="Windows">
+<img src="https://img.shields.io/badge/license-MIT-8B5CF6?style=flat-square" alt="MIT license">
+
+</td>
+  </tr>
 </table>
 
 ## More from Strongthium
